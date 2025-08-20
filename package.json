@@ -1,0 +1,16 @@
+{
+  "name": "se-fue-el-internert",
+  "version": "1.0.0",
+  "description": "Proyecto backend de simulacion de server lest",
+  "license": "ISC",
+  "author": "Wesling",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
